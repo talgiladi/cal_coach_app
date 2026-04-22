@@ -5,3 +5,4 @@ __pycache__/
 .env.local
 .venv/
 swift-style-embeddings.pkl
+.codex
